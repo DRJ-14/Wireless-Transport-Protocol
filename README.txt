@@ -1,8 +1,3 @@
-//Name: Dhanasekar Ravi Jayanthi
-//SCU ID: 07700005982
-
- 
-
 Execution Instructions (macOS)  
 
 Follow these steps to compile and run the source code on a macOS system:  
